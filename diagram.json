@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Eslam Gamal Elashry",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu1",
+      "top": -120,
+      "left": 140,
+      "attrs": { "accelZ": "1", "rotationX": "0", "rotationY": "0", "rotationZ": "0" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "imu1:GND", "esp:GND.1", "black", [] ],
+    [ "imu1:SDA", "esp:D21", "green", [] ],
+    [ "imu1:SCL", "esp:D22", "blue", [] ],
+    [ "imu1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "esp:GND.2", "imu1:AD0", "black", [ "v0" ] ],
+    [ "esp:22", "imu1:SCL", "green", [ "h0" ] ],
+    [ "imu1:SDA", "esp:21", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
