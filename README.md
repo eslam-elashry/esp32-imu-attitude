@@ -3,6 +3,12 @@
 Roll and pitch estimation on an ESP32 with an MPU6050, using a complementary
 filter. Runs in [Wokwi](https://wokwi.com) in the browser, no hardware needed.
 
+## Output
+
+![Wokwi serial plotter: roll and pitch converging after the board is tilted](serial-plotter.png)
+
+Board tilted 25° about X and 10° about Y: roll settles at 30.6° and pitch at 12.3° as the complementary filter converges.
+
 ## Why a complementary filter
 
 A gyroscope is smooth and fast but drifts: integrate it for a minute and the
