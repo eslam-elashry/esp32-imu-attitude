@@ -9,7 +9,7 @@
       "id": "imu1",
       "top": -120,
       "left": 140,
-      "attrs": { "accelZ": "1", "rotationX": "0", "rotationY": "0", "rotationZ": "0" }
+      "attrs": { "accelZ": "1", "rotationX": "25", "rotationY": "10", "rotationZ": "0" }
     }
   ],
   "connections": [
